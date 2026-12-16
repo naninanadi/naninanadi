@@ -48,7 +48,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/ana-soares-27736a348"><img src="https://img.shields.io/badge/LinkedIn-9cb380?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <a href="mailto:osoaresanaclara@gmail.com"><img src="https://img.shields.io/badge/E--mail-6b8f71?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <a href="https://www.instagram.com/naninanadi"><img src="https://img.shields.io/badge/Instagram-9cb380?style=for-the-badge&logo=instagram&logoColor=white"/></a>
+  <a href="https://www.instagram.com/SEU-INSTA"><img src="https://img.shields.io/badge/Instagram-9cb380?style=for-the-badge&logo=instagram&logoColor=white"/></a>
 </p>
 
 <p align="center">
