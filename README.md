@@ -13,7 +13,7 @@
 
 - estudo **Ciência da Computação** na **UFV – campus Florestal** (já no sétimo período)
 - sou bruxa, da vertente da **bruxaria natural**: ervas, chás, luas e plantinhas
-- anime favorito: **Diários de uma Apotecária**, porque um bom mistério e um bom remédio têm muito em comum
+- **Diários de uma Apotecária** é meu anime favorito!
 - tenho uma **gatinha calico** linda: a Haruzinha. Que é a supervisora oficial dos meus commits (ela aprova pisando no teclado)
 
 ### 🌱 meu sonho
