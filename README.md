@@ -11,12 +11,10 @@
 
 ### 🔮 quem sou eu
 
-- estudo **Ciência da Computação** na **UFV – campus Florestal**
-- pesquiso **modelos teórico-computacionais aplicados a aglomerados jovens**
-- também ando explorando **viés de gênero em LLMs**
+- estudo **Ciência da Computação** na **UFV – campus Florestal** (já no sétimo período)
 - sou bruxa, da vertente da **bruxaria natural**: ervas, chás, luas e plantinhas
 - anime favorito: **Diários de uma Apotecária**, porque um bom mistério e um bom remédio têm muito em comum
-- tenho uma **gatinha calico** linda a Haruzinha, que é a supervisora oficial dos meus commits (ela aprova pisando no teclado)
+- tenho uma **gatinha calico** linda: a Haruzinha. Que é a supervisora oficial dos meus commits (ela aprova pisando no teclado)
 
 ### 🌱 meu sonho
 
